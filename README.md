@@ -25,6 +25,25 @@ Transcripts ─┘
 
 The email and transcript workflows are launched independently. Both call the local LLM service configured in `src/extract/local_llm.py`.
 
+## Example outputs
+
+The following workbook screenshots show example records and output layouts from the project presentation.
+
+### Email pipeline
+
+![Example email pipeline workbook output](assets/email-pipeline-output.png)
+
+### Meeting transcript workflow
+
+<p align="center">
+  <img src="assets/transcript-output-summary.png" alt="Transcript workbook showing extracted company, meeting date, and summary" width="49%">
+  <img src="assets/transcript-output-actions.png" alt="Transcript workbook showing extracted decisions and action items" width="49%">
+</p>
+
+### Development workflow
+
+![VS Code view of the project workspace and email ingestion script](assets/vscode-example.png)
+
 ## Features
 
 - Extracts company names, contacts, dates, summaries, and follow-up information from email content.
@@ -104,7 +123,7 @@ Results are appended to `data/output/transcript_output.xlsx`. A `.docx` transcri
 
 ```text
 .
-├── assets/                 # README image
+├── assets/                 # README logo and presentation screenshots
 ├── data/
 │   ├── raw/                # Local email input
 │   ├── transcripts/        # Local transcript input
