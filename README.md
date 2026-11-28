@@ -60,7 +60,25 @@ The following workbook screenshots show example records and output layouts from 
 - A locally running [llama.cpp](https://github.com/ggml-org/llama.cpp) server and a compatible GGUF model
 - Gmail API OAuth credentials only if using the optional Gmail utility
 
-The model and llama.cpp binaries are not included in this repository. The Python dependencies, including the spaCy English model, are listed in `requirements.txt`.
+The Python dependencies, including the spaCy English model, are listed in `requirements.txt`. Model weights, compiled llama.cpp binaries, credentials, and local input/output data are not included in this repository.
+
+### Model and runtime used
+
+- **Model:** Mistral-7B-Instruct-v0.2, GGUF `Q4_K_M` quantization. The local model metadata identifies it as `mistralai_mistral-7b-instruct-v0.2`; the local file was named `mistral-7b-instruct.Q4_K_M.gguf` and is about 4.37 GB.
+- **Download:** A matching GGUF is available as [`mistral-7b-instruct-v0.2.Q4_K_M.gguf`](https://huggingface.co/TheBloke/Mistral-7B-Instruct-v0.2-GGUF/blob/main/mistral-7b-instruct-v0.2.Q4_K_M.gguf). Download only that file, not the whole model repository. The model weights are excluded from Git because of their size.
+- **Runtime:** The local Windows build used llama.cpp build `7710`, commit [`2bbe4c2cf`](https://github.com/ggml-org/llama.cpp/commit/2bbe4c2cf).
+
+To recreate the llama.cpp runtime at the recorded commit, build it from source:
+
+```powershell
+git clone https://github.com/ggml-org/llama.cpp.git
+Set-Location llama.cpp
+git checkout 2bbe4c2cf
+cmake -B build
+cmake --build build --config Release
+```
+
+Use the resulting `llama-server` executable with the downloaded GGUF model. The project calls the local server's `/completion` endpoint; the application does not select or download a model itself.
 
 ## Setup
 
