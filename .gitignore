@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+client_secret*.json
+credentials*.json
+token.json
+token.pickle
+token_*.pickle
+
+# Local data and generated workbooks
+/data/raw/*
+!/data/raw/.gitkeep
+/data/transcripts/*
+!/data/transcripts/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+/data/output/*.xlsx
+
+# Large local LLM files and llama.cpp binaries
+/models/
+*.gguf
+*.dll
+*.exe
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
