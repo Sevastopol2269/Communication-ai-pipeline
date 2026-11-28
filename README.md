@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="assets/ai-cup-logo.png" alt="AI Cup project logo" width="160">
   <h1>M&amp;A Communication Intelligence Pipeline</h1>
   <p>Turn unstructured business emails and meeting transcripts into structured pipeline insights.</p>
 </div>
@@ -141,7 +140,7 @@ Results are appended to `data/output/transcript_output.xlsx`. A `.docx` transcri
 
 ```text
 .
-├── assets/                 # README logo and presentation screenshots
+├── assets/                 # README screenshots
 ├── data/
 │   ├── raw/                # Local email input
 │   ├── transcripts/        # Local transcript input

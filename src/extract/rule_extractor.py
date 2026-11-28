@@ -5,7 +5,6 @@ import re
 # -----------------------------
 def extract_company(text: str) -> str:
     companies = [
-        "TE Connectivity",
         "Google",
         "Microsoft",
         "Amazon",
