@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>M&amp;A Communication Intelligence Pipeline</h1>
+  <h1>Business Communication Intelligence Pipeline</h1>
   <p>Turn unstructured business emails and meeting transcripts into structured pipeline insights.</p>
 </div>
 
